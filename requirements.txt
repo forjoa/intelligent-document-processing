@@ -6,13 +6,13 @@ asyncpg==0.30.0
 pgvector==0.3.5
 alembic==1.14.0
 pytesseract==0.3.13
-Pillow==11.0.0
+Pillow==13.0.0
 layoutparser==0.3.4
 pymupdf==1.24.13
 spacy==3.8.13
-sentence-transformers==3.3.1
+sentence-transformers==5.7.0
 --extra-index-url https://download.pytorch.org/whl/cpu
-torch==2.7.1+cpu
+torch==2.10.0+cpu
 pydantic==2.10.3
 pydantic-settings==2.6.1
 pytest==8.3.4
