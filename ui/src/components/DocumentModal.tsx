@@ -32,12 +32,12 @@ export function DocumentModal({ doc, onClose }: DocumentModalProps): JSX.Element
             <p className="font-semibold text-gray-900 truncate">{doc.filename}</p>
             <div className="flex items-center gap-2">
               <span className="text-xs bg-gray-100 text-gray-600 px-2 py-0.5 rounded-full">{doc.document_type}</span>
-              <span className="text-xs text-gray-400">{date}</span>
+              <span className="text-xs text-gray-500">{date}</span>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="shrink-0 text-gray-400 hover:text-gray-700 transition-colors text-xl leading-none"
+            className="shrink-0 text-gray-500 hover:text-gray-700 transition-colors text-xl leading-none"
             aria-label="Close"
           >
             ×
@@ -46,12 +46,12 @@ export function DocumentModal({ doc, onClose }: DocumentModalProps): JSX.Element
 
         <div className="px-6 py-5 overflow-y-auto">
           {fields.length === 0 ? (
-            <p className="text-sm text-gray-400">No extracted fields.</p>
+            <p className="text-sm text-gray-500">No extracted fields.</p>
           ) : (
             <dl className="space-y-3">
               {fields.map(([key, value]) => (
                 <div key={key} className="flex flex-col gap-0.5">
-                  <dt className="text-xs font-medium text-gray-400 uppercase tracking-wide">{key.replace(/_/g, ' ')}</dt>
+                  <dt className="text-xs font-medium text-gray-500 uppercase tracking-wide">{key.replace(/_/g, ' ')}</dt>
                   <dd className="text-sm text-gray-800 bg-gray-50 rounded-lg px-3 py-2 break-words">
                     {typeof value === 'object' ? JSON.stringify(value, null, 2) : String(value ?? '—')}
                   </dd>
